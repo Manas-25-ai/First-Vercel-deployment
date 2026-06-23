@@ -1,0 +1,7 @@
+* body{
+    font-family: sans-serif;
+    text-align: center;
+    padding: 60px;
+    background-image: linear-gradient(to right, #434343 0%, black 100%);
+    color: white;
+}
